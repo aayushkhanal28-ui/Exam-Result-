@@ -1,0 +1,541 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f9fc;
+  color: #111827;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+
+/* ================= HEADER ================= */
+
+.header {
+  height: 155px;
+  background: linear-gradient(135deg, #063b9f, #082d78);
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 35px;
+}
+
+.header-icon {
+  font-size: 65px;
+}
+
+.header h1 {
+  font-size: 48px;
+  margin-bottom: 8px;
+}
+
+.header p {
+  text-align: center;
+  font-size: 28px;
+  opacity: 0.9;
+}
+
+
+/* ================= STUDENT INFO ================= */
+
+.student-info {
+  width: 95%;
+  margin: 45px auto 38px;
+
+  padding: 30px 35px;
+
+  background: #e5f2ff;
+
+  border: 2px solid #c4def5;
+  border-radius: 18px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 35px;
+}
+
+.student-icon {
+  width: 145px;
+  height: 145px;
+
+  border-radius: 50%;
+
+  background: #0646bd;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 75px;
+}
+
+.student-details {
+  flex: 1;
+}
+
+.student-details h2 {
+  color: #071d4f;
+  font-size: 38px;
+  margin-bottom: 22px;
+}
+
+.student-grid {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  row-gap: 20px;
+  column-gap: 80px;
+}
+
+.student-grid div {
+  display: flex;
+  gap: 55px;
+
+  font-size: 27px;
+}
+
+.student-grid strong {
+  color: #0a2156;
+  min-width: 95px;
+}
+
+
+/* ================= TWO CARDS ================= */
+
+.result-container {
+  width: 95%;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  gap: 30px;
+}
+
+.card {
+  background: white;
+
+  border-radius: 18px;
+
+  overflow: hidden;
+
+  border: 2px solid #dce4ed;
+
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.05);
+}
+
+
+/* ================= CARD HEADER ================= */
+
+.card-header {
+  height: 90px;
+
+  background: linear-gradient(
+    135deg,
+    #063d9e,
+    #082c73
+  );
+
+  color: white;
+
+  display: flex;
+  align-items: center;
+
+  gap: 25px;
+
+  padding: 0 35px;
+}
+
+.card-header span {
+  font-size: 38px;
+}
+
+.card-header h2 {
+  font-size: 36px;
+}
+
+
+/* ================= SUBJECT TABLE ================= */
+
+.subject-content {
+  padding: 30px;
+}
+
+.subject-table {
+  border: 2px solid #dbe2ea;
+  border-radius: 17px;
+
+  overflow: hidden;
+}
+
+.table-header,
+.subject-row {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr 0.9fr;
+
+  align-items: center;
+
+  text-align: center;
+}
+
+.table-header {
+  background: #e2f1ff;
+
+  font-weight: bold;
+
+  font-size: 26px;
+
+  min-height: 67px;
+}
+
+.subject-row {
+  min-height: 78px;
+
+  border-top: 1px solid #dbe2ea;
+
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.subject-row > div,
+.table-header > div {
+  height: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-right: 1px solid #dbe2ea;
+}
+
+.subject-row > div:last-child,
+.table-header > div:last-child {
+  border-right: none;
+}
+
+
+/* ================= GRADES ================= */
+
+.grade {
+  display: inline-flex;
+
+  min-width: 95px;
+  height: 45px;
+
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 13px;
+
+  font-weight: bold;
+}
+
+.grade-Aplus,
+.grade-A {
+  background: #d1fae5;
+  color: #07883d;
+}
+
+.grade-Bplus,
+.grade-B {
+  background: #fff1c7;
+  color: #9b6500;
+}
+
+.grade-Cplus,
+.grade-C {
+  background: #e4e7eb;
+  color: #444;
+}
+
+.grade-F {
+  background: #ffdada;
+  color: #d00000;
+}
+
+
+/* ================= RESULT ================= */
+
+.result-content {
+  padding: 25px;
+}
+
+.summary-box {
+  background: #eafff6;
+
+  border-radius: 16px;
+
+  padding: 10px 20px;
+
+  margin-bottom: 22px;
+}
+
+.summary-row {
+  display: grid;
+
+  grid-template-columns: 55px 1fr auto;
+
+  align-items: center;
+
+  min-height: 52px;
+
+  gap: 15px;
+
+  font-size: 25px;
+}
+
+.summary-row strong {
+  font-size: 27px;
+}
+
+.summary-icon {
+  width: 42px;
+  height: 42px;
+
+  background: #e6ddff;
+
+  color: #3620bf;
+
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-weight: bold;
+}
+
+
+/* ================= PASS / FAIL ================= */
+
+.pass-box {
+  min-height: 78px;
+
+  background: #d8fbea;
+
+  border-radius: 16px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 15px 25px;
+
+  gap: 15px;
+
+  font-size: 28px;
+
+  margin-bottom: 22px;
+}
+
+.trophy {
+  font-size: 32px;
+}
+
+.result-badge {
+  margin-left: auto;
+
+  padding: 10px 30px;
+
+  border-radius: 15px;
+
+  color: white;
+
+  font-weight: bold;
+}
+
+.result-badge.pass {
+  background: #079447;
+}
+
+.result-badge.fail {
+  background: #dc2626;
+}
+
+
+/* ================= OVERALL GRADE ================= */
+
+.overall-grade {
+  min-height: 95px;
+
+  background: #f0e9ff;
+
+  border: 1px solid #d7c6ff;
+
+  border-radius: 16px;
+
+  display: grid;
+
+  grid-template-columns: 55px 1fr auto;
+
+  align-items: center;
+
+  padding: 15px 25px;
+
+  column-gap: 15px;
+}
+
+.star {
+  font-size: 40px;
+  color: #4924d6;
+}
+
+.overall-grade strong {
+  font-size: 28px;
+  color: #312070;
+}
+
+.grade-big {
+  background: #dfd3ff;
+
+  color: #4b26cf;
+
+  padding: 8px 30px;
+
+  border-radius: 14px;
+
+  font-size: 27px;
+
+  font-weight: bold;
+}
+
+.overall-grade small {
+  grid-column: 2 / 4;
+
+  text-align: center;
+
+  font-size: 18px;
+
+  margin-top: 5px;
+}
+
+
+/* ================= BUTTON ================= */
+
+.show-result-btn {
+  display: block;
+
+  width: 390px;
+
+  margin: 28px auto 0;
+
+  padding: 18px;
+
+  border: none;
+
+  border-radius: 15px;
+
+  background: linear-gradient(
+    135deg,
+    #095be5,
+    #0751c7
+  );
+
+  color: white;
+
+  font-size: 27px;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.show-result-btn:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 5px 15px rgba(0, 70, 200, 0.3);
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 900px) {
+
+  .header {
+    height: auto;
+    padding: 25px;
+  }
+
+  .header h1 {
+    font-size: 32px;
+  }
+
+  .header p {
+    font-size: 20px;
+  }
+
+  .student-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .result-container {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .header {
+    flex-direction: column;
+    gap: 5px;
+    text-align: center;
+  }
+
+  .header h1 {
+    font-size: 25px;
+  }
+
+  .header p {
+    font-size: 17px;
+  }
+
+  .student-info {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .student-grid div {
+    font-size: 18px;
+    gap: 15px;
+  }
+
+  .student-details h2 {
+    font-size: 27px;
+  }
+
+  .card-header h2 {
+    font-size: 26px;
+  }
+
+  .table-header,
+  .subject-row {
+    font-size: 17px;
+  }
+
+  .summary-row {
+    font-size: 18px;
+  }
+
+  .pass-box {
+    font-size: 20px;
+  }
+
+  .show-result-btn {
+    width: 90%;
+    font-size: 21px;
+  }
+
+}
